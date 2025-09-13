@@ -1,0 +1,37 @@
+React is a single page application
+
+istall node
+verify                                          >>>   node -v
+verify python                              >>>    python --version
+
+create a folder anywhere
+
+move to folder
+create react project                    >>>  npm create vite@latest
+give the project name
+select react
+select javascript
+react project created
+
+cd react-folder-name
+open vs code                               >>> code .
+now we can see the project file now
+open terminal 
+
+install modules                         >>> npm install
+now node modules has been installed
+
+run react project                       >>> npm run dev
+
+
+install extensions
+1. run on save
+2. es7 react snippets by dsznajder
+
+create a components folder in src folder
+inside the src/components/ create a file named Card.jsx 
+ 
+------  now in card,jsx -----
+type rafce hit enter
+
+now add <Card/> in app.jsx inside return
